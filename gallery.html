@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photos | Rangmanch 2027</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="header"></header>
+  <main>
+    <section class="container">
+      <h2>Photo Gallery</h2>
+      <p class="sub">Click any picture to view it large</p>
+      <div class="gallery" id="gallery"></div>
+    </section>
+    <div class="lightbox" id="lightbox" hidden>
+      <div id="big" style="width:min(800px,100%)"></div>
+      <div class="actions">
+        <button class="btn outline" id="prev">← Previous</button>
+        <button class="btn" id="close">Close</button>
+        <button class="btn outline" id="next">Next →</button>
+      </div>
+    </div>
+  </main>
+  <footer id="footer"></footer>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

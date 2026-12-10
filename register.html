@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register | Rangmanch 2027</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="header"></header>
+  <main>
+    <section class="container">
+      <h2>Event Registration</h2>
+      <p class="sub">Demo form: nothing is sent online. Name, event and ticket number are saved only in this browser.</p>
+      <div class="success" id="success" role="status" hidden></div>
+      <form id="reg-form" novalidate>
+        <div><label for="name">Full name</label><input type="text" id="name" name="name" ><span class="error" id="err-name"></span></div>
+        <div><label for="email">Email</label><input type="email" id="email" name="email" ><span class="error" id="err-email"></span></div>
+        <div><label for="phone">Mobile number</label><input type="tel" id="phone" name="phone" maxlength="10"><span class="error" id="err-phone"></span></div>
+        <div><label for="college">College name</label><input type="text" id="college" name="college" ><span class="error" id="err-college"></span></div>
+        <div><label for="event">Event</label><select id="event" name="event"><option value="">-- Select event --</option></select><span class="error" id="err-event"></span></div>
+        <div id="team-row" hidden><label for="team">Team name</label><input type="text" id="team" name="team" ><span class="error" id="err-team"></span></div>
+        <div><label class="check"><input type="checkbox" name="agree"> I agree to follow the event rules</label><span class="error" id="err-agree"></span></div>
+        <button class="btn" type="submit">Submit Registration</button>
+      </form>
+    </section>
+
+    <section class="container" id="saved" hidden>
+      <h2>Registrations on this device</h2>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Ticket</th><th>Name</th><th>Event</th></tr></thead>
+        <tbody></tbody>
+      </table></div>
+    </section>
+  </main>
+  <footer id="footer"></footer>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
